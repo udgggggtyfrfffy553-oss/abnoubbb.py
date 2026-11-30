@@ -17,8 +17,8 @@ urllib3.disable_warnings(urllib3.exceptions.InsecureRequestWarning)
 # ==============================================================================
 # إعدادات البوت الأساسية (ضع الـ Telegram ID الخاص بك مكان 123456789)
 # ==============================================================================
-BOT_TOKEN = "9165532918:AAFrYkLVvKVU1EYz_6oq8OL45F_7ZjCVZug"
-OWNER_ID = 123456789  # الآيدي الخاص بصانع البوت فقط
+BOT_TOKEN = "8900488455:AAHT1JBfQ9JsWrJlfmPMOj2xF-a8OCGvqyU"
+OWNER_ID = 8980518728  # الآيدي الخاص بصانع البوت فقط
 DEV_URL = "https://t.me/YourUsername"  # رابط حسابك لزر DEV $
 
 bot = telebot.TeleBot(BOT_TOKEN, parse_mode="HTML")
